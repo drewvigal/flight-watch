@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T05:06:07.942Z",
+ "updatedAt": "2026-12-11T07:11:35.827Z",
  "observations": [
   {
    "ts": "2026-11-16T05:51:33.398Z",
@@ -5592,6 +5592,126 @@
     "mixed": false,
     "dest": "SFO"
    }
+  },
+  {
+   "ts": "2026-12-11T07:10:48.202Z",
+   "routeId": "pdx-milan-holidays-2026",
+   "outbound": "2026-12-13",
+   "return": "2027-01-01",
+   "lowest": 1464,
+   "lows": {
+    "1": {
+     "any": 1503,
+     "single": 1503
+    },
+    "2": {
+     "any": 1464
+    }
+   },
+   "googleLevel": "typical",
+   "googleTypical": [
+    770,
+    1750
+   ],
+   "cheapest": {
+    "airlines": [
+     "United",
+     "Lufthansa"
+    ],
+    "stops": 2,
+    "mixed": true,
+    "dest": "LIN"
+   }
+  },
+  {
+   "ts": "2026-12-11T07:10:53.186Z",
+   "routeId": "pdx-milan-holidays-2026",
+   "outbound": "2026-12-15",
+   "return": "2027-01-03",
+   "lowest": 2026,
+   "lows": {
+    "1": {
+     "any": 2594,
+     "single": 2594
+    },
+    "2": {
+     "any": 2026
+    }
+   },
+   "googleLevel": "high",
+   "googleTypical": [
+    770,
+    1750
+   ],
+   "cheapest": {
+    "airlines": [
+     "American",
+     "British Airways"
+    ],
+    "stops": 2,
+    "mixed": true,
+    "dest": "LIN"
+   }
+  },
+  {
+   "ts": "2026-12-11T07:11:09.080Z",
+   "routeId": "pdx-milan-holidays-2026",
+   "outbound": "2026-12-17",
+   "return": "2027-01-04",
+   "lowest": 2032,
+   "lows": {
+    "1": {
+     "any": 2697,
+     "single": 2697
+    },
+    "2": {
+     "any": 2032
+    }
+   },
+   "googleLevel": "high",
+   "googleTypical": [
+    770,
+    1750
+   ],
+   "cheapest": {
+    "airlines": [
+     "Delta",
+     "Air France"
+    ],
+    "stops": 2,
+    "mixed": true,
+    "dest": "MXP"
+   }
+  },
+  {
+   "ts": "2026-12-11T07:11:30.600Z",
+   "routeId": "pdx-bay-area",
+   "outbound": "2027-01-14",
+   "return": "2027-01-17",
+   "lowest": 171,
+   "lows": {
+    "0": {
+     "any": 187,
+     "single": 187
+    },
+    "1": {
+     "any": 171,
+     "single": 171
+    }
+   },
+   "googleLevel": "typical",
+   "googleTypical": [
+    160,
+    350
+   ],
+   "cheapest": {
+    "airlines": [
+     "Frontier"
+    ],
+    "stops": 1,
+    "mixed": false,
+    "dest": "SFO"
+   }
   }
  ],
  "latest": {
@@ -10123,284 +10243,56 @@
      },
      "outbound": "2026-12-13",
      "return": "2027-01-01",
-     "fetchedAt": "2026-12-04T22:03:25.694Z",
+     "fetchedAt": "2026-12-11T07:10:48.202Z",
      "options": [
       {
-       "price": 1511,
-       "airlines": [
-        {
-         "code": "AA",
-         "name": "American"
-        }
-       ],
-       "primary": "AA",
-       "mixed": false,
-       "stops": 2,
-       "durationMin": 1432,
-       "path": [
-        "PDX",
-        "ORD",
-        "JFK",
-        "MXP"
-       ],
-       "dest": "MXP",
-       "depart": "2026-12-13 23:13",
-       "arrive": "2026-12-15 08:05",
-       "layovers": [
-        {
-         "id": "ORD",
-         "min": 97
-        },
-        {
-         "id": "JFK",
-         "min": 476
-        }
-       ],
-       "flightNumbers": [
-        "AA 3329",
-        "AA 1796",
-        "AA 198"
-       ],
-       "top": false
-      },
-      {
-       "price": 1570,
-       "airlines": [
-        {
-         "code": "AC",
-         "name": "Air Canada"
-        }
-       ],
-       "primary": "AC",
-       "mixed": false,
-       "stops": 2,
-       "durationMin": 1085,
-       "path": [
-        "PDX",
-        "YVR",
-        "YUL",
-        "MXP"
-       ],
-       "dest": "MXP",
-       "depart": "2026-12-13 07:00",
-       "arrive": "2026-12-14 10:05",
-       "layovers": [
-        {
-         "id": "YVR",
-         "min": 206
-        },
-        {
-         "id": "YUL",
-         "min": 45
-        }
-       ],
-       "flightNumbers": [
-        "AC 8649",
-        "AC 306",
-        "AC 894"
-       ],
-       "top": true
-      },
-      {
-       "price": 1598,
-       "airlines": [
-        {
-         "code": "BA",
-         "name": "British Airways"
-        }
-       ],
-       "primary": "BA",
-       "mixed": false,
-       "stops": 1,
-       "durationMin": 1035,
-       "path": [
-        "PDX",
-        "LHR",
-        "MXP"
-       ],
-       "dest": "MXP",
-       "depart": "2026-12-13 17:45",
-       "arrive": "2026-12-14 20:00",
-       "layovers": [
-        {
-         "id": "LHR",
-         "min": 335
-        }
-       ],
-       "flightNumbers": [
-        "BA 266",
-        "BA 588"
-       ],
-       "top": true
-      },
-      {
-       "price": 1649,
-       "airlines": [
-        {
-         "code": "AC",
-         "name": "Air Canada"
-        },
-        {
-         "code": "LH",
-         "name": "Lufthansa"
-        },
-        {
-         "code": "EN",
-         "name": "Air Dolomiti"
-        }
-       ],
-       "primary": "LH",
-       "mixed": true,
-       "stops": 2,
-       "durationMin": 1045,
-       "path": [
-        "PDX",
-        "YVR",
-        "MUC",
-        "MXP"
-       ],
-       "dest": "MXP",
-       "depart": "2026-12-13 10:00",
-       "arrive": "2026-12-14 12:25",
-       "layovers": [
-        {
-         "id": "YVR",
-         "min": 251
-        },
-        {
-         "id": "MUC",
-         "min": 50
-        }
-       ],
-       "flightNumbers": [
-        "AC 8651",
-        "LH 477",
-        "EN 1854"
-       ],
-       "top": false
-      },
-      {
-       "price": 1654,
+       "price": 1464,
        "airlines": [
         {
          "code": "UA",
          "name": "United"
         },
         {
-         "code": "EN",
-         "name": "Air Dolomiti"
+         "code": "LH",
+         "name": "Lufthansa"
         }
        ],
        "primary": "UA",
        "mixed": true,
        "stops": 2,
-       "durationMin": 1002,
+       "durationMin": 1130,
        "path": [
         "PDX",
-        "ORD",
-        "MUC",
-        "MXP"
+        "DEN",
+        "FRA",
+        "LIN"
        ],
-       "dest": "MXP",
-       "depart": "2026-12-13 10:43",
-       "arrive": "2026-12-14 12:25",
+       "dest": "LIN",
+       "depart": "2026-12-13 08:50",
+       "arrive": "2026-12-14 12:40",
        "layovers": [
         {
-         "id": "ORD",
-         "min": 75
+         "id": "DEN",
+         "min": 215
         },
         {
-         "id": "MUC",
-         "min": 100
-        }
-       ],
-       "flightNumbers": [
-        "UA 1923",
-        "UA 953",
-        "EN 1854"
-       ],
-       "top": true
-      },
-      {
-       "price": 1737,
-       "airlines": [
-        {
-         "code": "UA",
-         "name": "United"
-        },
-        {
-         "code": "LX",
-         "name": "SWISS"
-        }
-       ],
-       "primary": "LX",
-       "mixed": true,
-       "stops": 2,
-       "durationMin": 1066,
-       "path": [
-        "PDX",
-        "SFO",
-        "ZRH",
-        "MXP"
-       ],
-       "dest": "MXP",
-       "depart": "2026-12-13 15:44",
-       "arrive": "2026-12-14 18:30",
-       "layovers": [
-        {
-         "id": "SFO",
-         "min": 108
-        },
-        {
-         "id": "ZRH",
+         "id": "FRA",
          "min": 125
         }
        ],
        "flightNumbers": [
-        "UA 1292",
-        "LX 39",
-        "LX 1622"
+        "UA 2375",
+        "UA 182",
+        "LH 272"
        ],
        "top": false
       },
       {
-       "price": 1738,
+       "price": 1479,
        "airlines": [
         {
-         "code": "KL",
-         "name": "KLM"
-        }
-       ],
-       "primary": "KL",
-       "mixed": false,
-       "stops": 1,
-       "durationMin": 800,
-       "path": [
-        "PDX",
-        "AMS",
-        "LIN"
-       ],
-       "dest": "LIN",
-       "depart": "2026-12-13 13:40",
-       "arrive": "2026-12-14 12:00",
-       "layovers": [
-        {
-         "id": "AMS",
-         "min": 125
-        }
-       ],
-       "flightNumbers": [
-        "KL 616",
-        "KL 1597"
-       ],
-       "top": true
-      },
-      {
-       "price": 1748,
-       "airlines": [
-        {
-         "code": "UA",
-         "name": "United"
+         "code": "AC",
+         "name": "Air Canada"
         },
         {
          "code": "LH",
@@ -10410,119 +10302,35 @@
        "primary": "LH",
        "mixed": true,
        "stops": 2,
-       "durationMin": 1120,
+       "durationMin": 940,
        "path": [
         "PDX",
-        "ORD",
+        "YVR",
         "FRA",
         "MXP"
        ],
        "dest": "MXP",
-       "depart": "2026-12-13 07:00",
+       "depart": "2026-12-13 10:00",
        "arrive": "2026-12-14 10:40",
        "layovers": [
         {
-         "id": "ORD",
-         "min": 193
+         "id": "YVR",
+         "min": 126
         },
         {
          "id": "FRA",
-         "min": 115
+         "min": 75
         }
        ],
        "flightNumbers": [
-        "UA 2306",
-        "LH 431",
+        "AC 8651",
+        "LH 493",
         "LH 248"
-       ],
-       "top": false
-      },
-      {
-       "price": 1770,
-       "airlines": [
-        {
-         "code": "DL",
-         "name": "Delta"
-        },
-        {
-         "code": "AF",
-         "name": "Air France"
-        }
-       ],
-       "primary": "DL",
-       "mixed": true,
-       "stops": 2,
-       "durationMin": 1015,
-       "path": [
-        "PDX",
-        "ATL",
-        "CDG",
-        "LIN"
-       ],
-       "dest": "LIN",
-       "depart": "2026-12-13 06:50",
-       "arrive": "2026-12-14 08:45",
-       "layovers": [
-        {
-         "id": "ATL",
-         "min": 78
-        },
-        {
-         "id": "CDG",
-         "min": 60
-        }
-       ],
-       "flightNumbers": [
-        "DL 662",
-        "DL 82",
-        "AF 1212"
        ],
        "top": true
       },
       {
-       "price": 1774,
-       "airlines": [
-        {
-         "code": "DL",
-         "name": "Delta"
-        },
-        {
-         "code": "KL",
-         "name": "KLM"
-        }
-       ],
-       "primary": "KL",
-       "mixed": true,
-       "stops": 2,
-       "durationMin": 1020,
-       "path": [
-        "PDX",
-        "MSP",
-        "AMS",
-        "LIN"
-       ],
-       "dest": "LIN",
-       "depart": "2026-12-13 13:55",
-       "arrive": "2026-12-14 15:55",
-       "layovers": [
-        {
-         "id": "MSP",
-         "min": 125
-        },
-        {
-         "id": "AMS",
-         "min": 120
-        }
-       ],
-       "flightNumbers": [
-        "DL 2129",
-        "KL 656",
-        "KL 1615"
-       ],
-       "top": false
-      },
-      {
-       "price": 1786,
+       "price": 1483,
        "airlines": [
         {
          "code": "AC",
@@ -10564,7 +10372,229 @@
        "top": false
       },
       {
-       "price": 3681,
+       "price": 1503,
+       "airlines": [
+        {
+         "code": "KL",
+         "name": "KLM"
+        }
+       ],
+       "primary": "KL",
+       "mixed": false,
+       "stops": 1,
+       "durationMin": 800,
+       "path": [
+        "PDX",
+        "AMS",
+        "LIN"
+       ],
+       "dest": "LIN",
+       "depart": "2026-12-13 13:40",
+       "arrive": "2026-12-14 12:00",
+       "layovers": [
+        {
+         "id": "AMS",
+         "min": 125
+        }
+       ],
+       "flightNumbers": [
+        "KL 616",
+        "KL 1597"
+       ],
+       "top": true
+      },
+      {
+       "price": 1603,
+       "airlines": [
+        {
+         "code": "DL",
+         "name": "Delta"
+        },
+        {
+         "code": "AF",
+         "name": "Air France"
+        }
+       ],
+       "primary": "DL",
+       "mixed": true,
+       "stops": 2,
+       "durationMin": 1015,
+       "path": [
+        "PDX",
+        "ATL",
+        "CDG",
+        "LIN"
+       ],
+       "dest": "LIN",
+       "depart": "2026-12-13 06:50",
+       "arrive": "2026-12-14 08:45",
+       "layovers": [
+        {
+         "id": "ATL",
+         "min": 78
+        },
+        {
+         "id": "CDG",
+         "min": 60
+        }
+       ],
+       "flightNumbers": [
+        "DL 662",
+        "DL 82",
+        "AF 1212"
+       ],
+       "top": true
+      },
+      {
+       "price": 1612,
+       "airlines": [
+        {
+         "code": "DL",
+         "name": "Delta"
+        }
+       ],
+       "primary": "DL",
+       "mixed": false,
+       "stops": 1,
+       "durationMin": 1135,
+       "path": [
+        "PDX",
+        "ATL",
+        "MXP"
+       ],
+       "dest": "MXP",
+       "depart": "2026-12-13 06:50",
+       "arrive": "2026-12-14 10:45",
+       "layovers": [
+        {
+         "id": "ATL",
+         "min": 328
+        }
+       ],
+       "flightNumbers": [
+        "DL 662",
+        "DL 174"
+       ],
+       "top": true
+      },
+      {
+       "price": 1632,
+       "airlines": [
+        {
+         "code": "BA",
+         "name": "British Airways"
+        }
+       ],
+       "primary": "BA",
+       "mixed": false,
+       "stops": 1,
+       "durationMin": 1035,
+       "path": [
+        "PDX",
+        "LHR",
+        "MXP"
+       ],
+       "dest": "MXP",
+       "depart": "2026-12-13 17:45",
+       "arrive": "2026-12-14 20:00",
+       "layovers": [
+        {
+         "id": "LHR",
+         "min": 335
+        }
+       ],
+       "flightNumbers": [
+        "BA 266",
+        "BA 588"
+       ],
+       "top": true
+      },
+      {
+       "price": 1688,
+       "airlines": [
+        {
+         "code": "DL",
+         "name": "Delta"
+        },
+        {
+         "code": "KL",
+         "name": "KLM"
+        }
+       ],
+       "primary": "KL",
+       "mixed": true,
+       "stops": 2,
+       "durationMin": 1090,
+       "path": [
+        "PDX",
+        "ATL",
+        "AMS",
+        "LIN"
+       ],
+       "dest": "LIN",
+       "depart": "2026-12-13 06:50",
+       "arrive": "2026-12-14 10:00",
+       "layovers": [
+        {
+         "id": "ATL",
+         "min": 88
+        },
+        {
+         "id": "AMS",
+         "min": 150
+        }
+       ],
+       "flightNumbers": [
+        "DL 662",
+        "KL 624",
+        "KL 1613"
+       ],
+       "top": false
+      },
+      {
+       "price": 1688,
+       "airlines": [
+        {
+         "code": "DL",
+         "name": "Delta"
+        },
+        {
+         "code": "KL",
+         "name": "KLM"
+        }
+       ],
+       "primary": "KL",
+       "mixed": true,
+       "stops": 2,
+       "durationMin": 1020,
+       "path": [
+        "PDX",
+        "MSP",
+        "AMS",
+        "LIN"
+       ],
+       "dest": "LIN",
+       "depart": "2026-12-13 13:55",
+       "arrive": "2026-12-14 15:55",
+       "layovers": [
+        {
+         "id": "MSP",
+         "min": 125
+        },
+        {
+         "id": "AMS",
+         "min": 120
+        }
+       ],
+       "flightNumbers": [
+        "DL 2129",
+        "KL 656",
+        "KL 1615"
+       ],
+       "top": false
+      },
+      {
+       "price": 1994,
        "airlines": [
         {
          "code": "BA",
@@ -10597,37 +10627,13 @@
       }
      ],
      "google": {
-      "lowest": 1511,
+      "lowest": 1464,
       "level": "typical",
       "typical": [
-       750,
+       770,
        1750
       ],
       "history": [
-       [
-        1791183600,
-        1392
-       ],
-       [
-        1791270000,
-        1392
-       ],
-       [
-        1791356400,
-        1392
-       ],
-       [
-        1791442800,
-        1392
-       ],
-       [
-        1791529200,
-        1287
-       ],
-       [
-        1791615600,
-        1287
-       ],
        [
         1791702000,
         1287
@@ -10842,11 +10848,35 @@
        ],
        [
         1796284800,
-        1398
+        1448
        ],
        [
         1796371200,
         1511
+       ],
+       [
+        1796457600,
+        1511
+       ],
+       [
+        1796544000,
+        1444
+       ],
+       [
+        1796630400,
+        1366
+       ],
+       [
+        1796716800,
+        1482
+       ],
+       [
+        1796803200,
+        1482
+       ],
+       [
+        1796889600,
+        1464
        ]
       ]
      },
@@ -12362,14 +12392,14 @@
     },
     "2026-12-14_2027-01-01": {
      "airlineOptions": {
-      "fetchedAt": "2026-12-04T22:03:55.245Z",
+      "fetchedAt": "2026-12-11T07:11:26.296Z",
       "airlines": [
        "FI",
        "NO"
       ],
       "options": [
        {
-        "price": 3161,
+        "price": 2682,
         "airlines": [
          {
           "code": "FI",
@@ -15979,94 +16009,94 @@
     "2026-12-15_2027-01-03": {
      "outbound": "2026-12-15",
      "return": "2027-01-03",
-     "fetchedAt": "2026-12-04T22:03:34.269Z",
+     "fetchedAt": "2026-12-11T07:10:53.186Z",
      "options": [
       {
-       "price": 2125,
+       "price": 2026,
        "airlines": [
         {
-         "code": "DL",
-         "name": "Delta"
+         "code": "AA",
+         "name": "American"
         },
         {
-         "code": "AF",
-         "name": "Air France"
+         "code": "BA",
+         "name": "British Airways"
         }
        ],
-       "primary": "AF",
+       "primary": "BA",
        "mixed": true,
        "stops": 2,
-       "durationMin": 1070,
+       "durationMin": 1126,
        "path": [
         "PDX",
-        "JFK",
-        "CDG",
-        "MXP"
-       ],
-       "dest": "MXP",
-       "depart": "2026-12-15 07:10",
-       "arrive": "2026-12-16 10:00",
-       "layovers": [
-        {
-         "id": "JFK",
-         "min": 121
-        },
-        {
-         "id": "CDG",
-         "min": 105
-        }
-       ],
-       "flightNumbers": [
-        "DL 451",
-        "AF 3",
-        "AF 1830"
-       ],
-       "top": false
-      },
-      {
-       "price": 2268,
-       "airlines": [
-        {
-         "code": "DL",
-         "name": "Delta"
-        },
-        {
-         "code": "KL",
-         "name": "KLM"
-        }
-       ],
-       "primary": "DL",
-       "mixed": true,
-       "stops": 2,
-       "durationMin": 1136,
-       "path": [
-        "PDX",
-        "MSP",
-        "AMS",
+        "PHL",
+        "LHR",
         "LIN"
        ],
        "dest": "LIN",
-       "depart": "2026-12-15 11:59",
-       "arrive": "2026-12-16 15:55",
+       "depart": "2026-12-15 07:44",
+       "arrive": "2026-12-16 11:30",
        "layovers": [
         {
-         "id": "MSP",
-         "min": 113
+         "id": "PHL",
+         "min": 161
         },
         {
-         "id": "AMS",
-         "min": 220
+         "id": "LHR",
+         "min": 110
         }
        ],
        "flightNumbers": [
-        "DL 1968",
-        "DL 162",
-        "KL 1615"
+        "AA 424",
+        "BA 66",
+        "BA 568"
        ],
        "top": true
       },
       {
-       "price": 2364,
+       "price": 2101,
+       "airlines": [
+        {
+         "code": "AA",
+         "name": "American"
+        },
+        {
+         "code": "BA",
+         "name": "British Airways"
+        }
+       ],
+       "primary": "AA",
+       "mixed": true,
+       "stops": 2,
+       "durationMin": 1030,
+       "path": [
+        "PDX",
+        "ORD",
+        "LHR",
+        "LIN"
+       ],
+       "dest": "LIN",
+       "depart": "2026-12-15 13:30",
+       "arrive": "2026-12-16 15:40",
+       "layovers": [
+        {
+         "id": "ORD",
+         "min": 46
+        },
+        {
+         "id": "LHR",
+         "min": 130
+        }
+       ],
+       "flightNumbers": [
+        "AA 562",
+        "AA 90",
+        "BA 572"
+       ],
+       "top": false
+      },
+      {
+       "price": 2244,
        "airlines": [
         {
          "code": "DL",
@@ -16108,91 +16138,7 @@
        "top": true
       },
       {
-       "price": 2410,
-       "airlines": [
-        {
-         "code": "DL",
-         "name": "Delta"
-        },
-        {
-         "code": "AZ",
-         "name": "ITA"
-        }
-       ],
-       "primary": "DL",
-       "mixed": true,
-       "stops": 2,
-       "durationMin": 1036,
-       "path": [
-        "PDX",
-        "MSP",
-        "FCO",
-        "LIN"
-       ],
-       "dest": "LIN",
-       "depart": "2026-12-15 11:59",
-       "arrive": "2026-12-16 14:15",
-       "layovers": [
-        {
-         "id": "MSP",
-         "min": 48
-        },
-        {
-         "id": "FCO",
-         "min": 150
-        }
-       ],
-       "flightNumbers": [
-        "DL 1968",
-        "DL 302",
-        "AZ 2042"
-       ],
-       "top": true
-      },
-      {
-       "price": 2428,
-       "airlines": [
-        {
-         "code": "DL",
-         "name": "Delta"
-        },
-        {
-         "code": "KL",
-         "name": "KLM"
-        }
-       ],
-       "primary": "DL",
-       "mixed": true,
-       "stops": 2,
-       "durationMin": 1140,
-       "path": [
-        "PDX",
-        "MSP",
-        "AMS",
-        "LIN"
-       ],
-       "dest": "LIN",
-       "depart": "2026-12-15 06:00",
-       "arrive": "2026-12-16 10:00",
-       "layovers": [
-        {
-         "id": "MSP",
-         "min": 255
-        },
-        {
-         "id": "AMS",
-         "min": 95
-        }
-       ],
-       "flightNumbers": [
-        "DL 2369",
-        "DL 160",
-        "KL 1613"
-       ],
-       "top": false
-      },
-      {
-       "price": 2434,
+       "price": 2244,
        "airlines": [
         {
          "code": "DL",
@@ -16206,161 +16152,35 @@
        "primary": "AF",
        "mixed": true,
        "stops": 2,
-       "durationMin": 1043,
+       "durationMin": 1145,
        "path": [
         "PDX",
-        "SEA",
+        "JFK",
         "CDG",
         "LIN"
        ],
        "dest": "LIN",
-       "depart": "2026-12-15 11:32",
-       "arrive": "2026-12-16 13:55",
-       "layovers": [
-        {
-         "id": "SEA",
-         "min": 200
-        },
-        {
-         "id": "CDG",
-         "min": 95
-        }
-       ],
-       "flightNumbers": [
-        "DL 3818",
-        "AF 77",
-        "AF 1012"
-       ],
-       "top": false
-      },
-      {
-       "price": 2517,
-       "airlines": [
-        {
-         "code": "DL",
-         "name": "Delta"
-        },
-        {
-         "code": "KL",
-         "name": "KLM"
-        }
-       ],
-       "primary": "KL",
-       "mixed": true,
-       "stops": 2,
-       "durationMin": 1070,
-       "path": [
-        "PDX",
-        "JFK",
-        "AMS",
-        "LIN"
-       ],
-       "dest": "LIN",
        "depart": "2026-12-15 07:10",
-       "arrive": "2026-12-16 10:00",
+       "arrive": "2026-12-16 11:15",
        "layovers": [
         {
          "id": "JFK",
-         "min": 120
+         "min": 181
         },
         {
-         "id": "AMS",
+         "id": "CDG",
          "min": 110
         }
        ],
        "flightNumbers": [
         "DL 451",
-        "KL 642",
-        "KL 1613"
+        "AF 5",
+        "AF 1412"
        ],
        "top": false
       },
       {
-       "price": 2579,
-       "airlines": [
-        {
-         "code": "UA",
-         "name": "United"
-        },
-        {
-         "code": "AC",
-         "name": "Air Canada"
-        }
-       ],
-       "primary": "AC",
-       "mixed": true,
-       "stops": 2,
-       "durationMin": 1085,
-       "path": [
-        "PDX",
-        "ORD",
-        "YUL",
-        "MXP"
-       ],
-       "dest": "MXP",
-       "depart": "2026-12-15 07:00",
-       "arrive": "2026-12-16 10:05",
-       "layovers": [
-        {
-         "id": "ORD",
-         "min": 158
-        },
-        {
-         "id": "YUL",
-         "min": 73
-        }
-       ],
-       "flightNumbers": [
-        "UA 2306",
-        "AC 8484",
-        "AC 894"
-       ],
-       "top": false
-      },
-      {
-       "price": 2589,
-       "airlines": [
-        {
-         "code": "UA",
-         "name": "United"
-        },
-        {
-         "code": "EN",
-         "name": "Air Dolomiti"
-        }
-       ],
-       "primary": "UA",
-       "mixed": true,
-       "stops": 2,
-       "durationMin": 1085,
-       "path": [
-        "PDX",
-        "ORD",
-        "FRA",
-        "LIN"
-       ],
-       "dest": "LIN",
-       "depart": "2026-12-15 07:00",
-       "arrive": "2026-12-16 10:05",
-       "layovers": [
-        {
-         "id": "ORD",
-         "min": 128
-        },
-        {
-         "id": "FRA",
-         "min": 135
-        }
-       ],
-       "flightNumbers": [
-        "UA 2306",
-        "UA 944",
-        "EN 270"
-       ],
-       "top": false
-      },
-      {
-       "price": 2631,
+       "price": 2244,
        "airlines": [
         {
          "code": "DL",
@@ -16374,109 +16194,77 @@
        "primary": "AF",
        "mixed": true,
        "stops": 2,
-       "durationMin": 1011,
+       "durationMin": 1145,
        "path": [
         "PDX",
-        "LAX",
+        "JFK",
         "CDG",
         "LIN"
        ],
        "dest": "LIN",
-       "depart": "2026-12-15 17:29",
-       "arrive": "2026-12-16 19:20",
-       "layovers": [
-        {
-         "id": "LAX",
-         "min": 76
-        },
-        {
-         "id": "CDG",
-         "min": 60
-        }
-       ],
-       "flightNumbers": [
-        "DL 2551",
-        "AF 19",
-        "AF 1312"
-       ],
-       "top": false
-      },
-      {
-       "price": 2635,
-       "airlines": [
-        {
-         "code": "DL",
-         "name": "Delta"
-        },
-        {
-         "code": "KL",
-         "name": "KLM"
-        }
-       ],
-       "primary": "DL",
-       "mixed": true,
-       "stops": 2,
-       "durationMin": 1064,
-       "path": [
-        "PDX",
-        "SEA",
-        "AMS",
-        "LIN"
-       ],
-       "dest": "LIN",
-       "depart": "2026-12-15 09:16",
-       "arrive": "2026-12-16 12:00",
-       "layovers": [
-        {
-         "id": "SEA",
-         "min": 240
-        },
-        {
-         "id": "AMS",
-         "min": 55
-        }
-       ],
-       "flightNumbers": [
-        "DL 3953",
-        "DL 142",
-        "KL 1597"
-       ],
-       "top": false
-      },
-      {
-       "price": 2641,
-       "airlines": [
-        {
-         "code": "DL",
-         "name": "Delta"
-        }
-       ],
-       "primary": "DL",
-       "mixed": false,
-       "stops": 1,
-       "durationMin": 1060,
-       "path": [
-        "PDX",
-        "JFK",
-        "MXP"
-       ],
-       "dest": "MXP",
        "depart": "2026-12-15 07:10",
-       "arrive": "2026-12-16 09:50",
+       "arrive": "2026-12-16 11:15",
        "layovers": [
         {
          "id": "JFK",
-         "min": 261
+         "min": 121
+        },
+        {
+         "id": "CDG",
+         "min": 180
         }
        ],
        "flightNumbers": [
         "DL 451",
-        "DL 184"
+        "AF 3",
+        "AF 1412"
        ],
        "top": false
       },
       {
-       "price": 2730,
+       "price": 2341,
+       "airlines": [
+        {
+         "code": "AS",
+         "name": "Alaska"
+        },
+        {
+         "code": "BA",
+         "name": "British Airways"
+        }
+       ],
+       "primary": "BA",
+       "mixed": true,
+       "stops": 2,
+       "durationMin": 960,
+       "path": [
+        "PDX",
+        "SEA",
+        "LHR",
+        "LIN"
+       ],
+       "dest": "LIN",
+       "depart": "2026-12-15 10:30",
+       "arrive": "2026-12-16 11:30",
+       "layovers": [
+        {
+         "id": "SEA",
+         "min": 110
+        },
+        {
+         "id": "LHR",
+         "min": 85
+        }
+       ],
+       "flightNumbers": [
+        "AS 3217",
+        "BA 52",
+        "BA 568"
+       ],
+       "top": false
+      },
+      {
+       "price": 2344,
        "airlines": [
         {
          "code": "DL",
@@ -16518,7 +16306,7 @@
        "top": false
       },
       {
-       "price": 2734,
+       "price": 2348,
        "airlines": [
         {
          "code": "DL",
@@ -16529,38 +16317,206 @@
          "name": "KLM"
         }
        ],
-       "primary": "DL",
+       "primary": "KL",
        "mixed": true,
        "stops": 2,
-       "durationMin": 928,
+       "durationMin": 1070,
        "path": [
         "PDX",
-        "SEA",
+        "JFK",
         "AMS",
         "LIN"
        ],
        "dest": "LIN",
-       "depart": "2026-12-15 11:32",
-       "arrive": "2026-12-16 12:00",
+       "depart": "2026-12-15 07:10",
+       "arrive": "2026-12-16 10:00",
        "layovers": [
         {
-         "id": "SEA",
-         "min": 110
+         "id": "JFK",
+         "min": 120
         },
         {
          "id": "AMS",
-         "min": 55
+         "min": 110
         }
        ],
        "flightNumbers": [
-        "DL 3818",
-        "DL 142",
-        "KL 1597"
+        "DL 451",
+        "KL 642",
+        "KL 1613"
        ],
        "top": false
       },
       {
-       "price": 2768,
+       "price": 2352,
+       "airlines": [
+        {
+         "code": "UA",
+         "name": "United"
+        },
+        {
+         "code": "AC",
+         "name": "Air Canada"
+        }
+       ],
+       "primary": "AC",
+       "mixed": true,
+       "stops": 2,
+       "durationMin": 1085,
+       "path": [
+        "PDX",
+        "ORD",
+        "YUL",
+        "MXP"
+       ],
+       "dest": "MXP",
+       "depart": "2026-12-15 07:00",
+       "arrive": "2026-12-16 10:05",
+       "layovers": [
+        {
+         "id": "ORD",
+         "min": 158
+        },
+        {
+         "id": "YUL",
+         "min": 73
+        }
+       ],
+       "flightNumbers": [
+        "UA 2306",
+        "AC 8484",
+        "AC 894"
+       ],
+       "top": true
+      },
+      {
+       "price": 2384,
+       "airlines": [
+        {
+         "code": "DL",
+         "name": "Delta"
+        },
+        {
+         "code": "AF",
+         "name": "Air France"
+        }
+       ],
+       "primary": "AF",
+       "mixed": true,
+       "stops": 2,
+       "durationMin": 1179,
+       "path": [
+        "PDX",
+        "SEA",
+        "CDG",
+        "LIN"
+       ],
+       "dest": "LIN",
+       "depart": "2026-12-15 09:16",
+       "arrive": "2026-12-16 13:55",
+       "layovers": [
+        {
+         "id": "SEA",
+         "min": 330
+        },
+        {
+         "id": "CDG",
+         "min": 95
+        }
+       ],
+       "flightNumbers": [
+        "DL 3953",
+        "AF 77",
+        "AF 1012"
+       ],
+       "top": false
+      },
+      {
+       "price": 2454,
+       "airlines": [
+        {
+         "code": "UA",
+         "name": "United"
+        },
+        {
+         "code": "LH",
+         "name": "Lufthansa"
+        }
+       ],
+       "primary": "UA",
+       "mixed": true,
+       "stops": 2,
+       "durationMin": 1120,
+       "path": [
+        "PDX",
+        "ORD",
+        "FRA",
+        "MXP"
+       ],
+       "dest": "MXP",
+       "depart": "2026-12-15 07:00",
+       "arrive": "2026-12-16 10:40",
+       "layovers": [
+        {
+         "id": "ORD",
+         "min": 128
+        },
+        {
+         "id": "FRA",
+         "min": 170
+        }
+       ],
+       "flightNumbers": [
+        "UA 2306",
+        "UA 944",
+        "LH 248"
+       ],
+       "top": false
+      },
+      {
+       "price": 2536,
+       "airlines": [
+        {
+         "code": "UA",
+         "name": "United"
+        },
+        {
+         "code": "SN",
+         "name": "Brussels Airlines"
+        }
+       ],
+       "primary": "UA",
+       "mixed": true,
+       "stops": 2,
+       "durationMin": 997,
+       "path": [
+        "PDX",
+        "ORD",
+        "BRU",
+        "LIN"
+       ],
+       "dest": "LIN",
+       "depart": "2026-12-15 10:43",
+       "arrive": "2026-12-16 12:20",
+       "layovers": [
+        {
+         "id": "ORD",
+         "min": 61
+        },
+        {
+         "id": "BRU",
+         "min": 120
+        }
+       ],
+       "flightNumbers": [
+        "UA 1923",
+        "UA 972",
+        "SN 3147"
+       ],
+       "top": false
+      },
+      {
+       "price": 2555,
        "airlines": [
         {
          "code": "AC",
@@ -16602,126 +16558,88 @@
        "top": false
       },
       {
-       "price": 2884,
+       "price": 2594,
        "airlines": [
         {
-         "code": "UA",
-         "name": "United"
-        },
-        {
-         "code": "LH",
-         "name": "Lufthansa"
-        },
-        {
-         "code": "EN",
-         "name": "Air Dolomiti"
+         "code": "DL",
+         "name": "Delta"
         }
        ],
-       "primary": "LH",
-       "mixed": true,
-       "stops": 2,
-       "durationMin": 945,
+       "primary": "DL",
+       "mixed": false,
+       "stops": 1,
+       "durationMin": 1060,
        "path": [
         "PDX",
-        "DEN",
-        "FRA",
+        "JFK",
         "MXP"
        ],
        "dest": "MXP",
-       "depart": "2026-12-15 13:15",
-       "arrive": "2026-12-16 14:00",
+       "depart": "2026-12-15 07:10",
+       "arrive": "2026-12-16 09:50",
        "layovers": [
         {
-         "id": "DEN",
-         "min": 40
-        },
-        {
-         "id": "FRA",
-         "min": 110
+         "id": "JFK",
+         "min": 261
         }
        ],
        "flightNumbers": [
-        "UA 2064",
-        "LH 447",
-        "EN 250"
+        "DL 451",
+        "DL 184"
        ],
-       "top": false
+       "top": true
       },
       {
-       "price": 4063,
+       "price": 3177,
        "airlines": [
         {
-         "code": "AS",
-         "name": "Alaska"
+         "code": "DL",
+         "name": "Delta"
         },
         {
-         "code": "BA",
-         "name": "British Airways"
+         "code": "KL",
+         "name": "KLM"
         }
        ],
-       "primary": "BA",
+       "primary": "DL",
        "mixed": true,
        "stops": 2,
-       "durationMin": 960,
+       "durationMin": 928,
        "path": [
         "PDX",
         "SEA",
-        "LHR",
+        "AMS",
         "LIN"
        ],
        "dest": "LIN",
-       "depart": "2026-12-15 10:30",
-       "arrive": "2026-12-16 11:30",
+       "depart": "2026-12-15 11:32",
+       "arrive": "2026-12-16 12:00",
        "layovers": [
         {
          "id": "SEA",
          "min": 110
         },
         {
-         "id": "LHR",
-         "min": 85
+         "id": "AMS",
+         "min": 55
         }
        ],
        "flightNumbers": [
-        "AS 3217",
-        "BA 52",
-        "BA 568"
+        "DL 3818",
+        "DL 142",
+        "KL 1597"
        ],
        "top": false
       }
      ],
      "google": {
-      "lowest": 2125,
+      "lowest": 2026,
       "level": "high",
       "typical": [
-       750,
+       770,
        1750
       ],
       "history": [
-       [
-        1791183600,
-        1402
-       ],
-       [
-        1791270000,
-        1402
-       ],
-       [
-        1791356400,
-        1416
-       ],
-       [
-        1791442800,
-        1507
-       ],
-       [
-        1791529200,
-        1507
-       ],
-       [
-        1791615600,
-        1567
-       ],
        [
         1791702000,
         1562
@@ -16936,11 +16854,35 @@
        ],
        [
         1796284800,
-        2099
+        2098
        ],
        [
         1796371200,
-        2125
+        1958
+       ],
+       [
+        1796457600,
+        2126
+       ],
+       [
+        1796544000,
+        2123
+       ],
+       [
+        1796630400,
+        2026
+       ],
+       [
+        1796716800,
+        2054
+       ],
+       [
+        1796803200,
+        2119
+       ],
+       [
+        1796889600,
+        2026
        ]
       ]
      },
@@ -22136,136 +22078,262 @@
     "2026-12-17_2027-01-04": {
      "outbound": "2026-12-17",
      "return": "2027-01-04",
-     "fetchedAt": "2026-11-27T22:46:04.483Z",
+     "fetchedAt": "2026-12-11T07:11:09.080Z",
      "options": [
       {
-       "price": 2046,
+       "price": 2032,
        "airlines": [
         {
-         "code": "AA",
-         "name": "American"
+         "code": "DL",
+         "name": "Delta"
         },
         {
-         "code": "BA",
-         "name": "British Airways"
+         "code": "AF",
+         "name": "Air France"
         }
        ],
-       "primary": "BA",
+       "primary": "AF",
        "mixed": true,
        "stops": 2,
-       "durationMin": 1125,
+       "durationMin": 1375,
        "path": [
         "PDX",
-        "PHL",
-        "LHR",
+        "SEA",
+        "CDG",
         "MXP"
        ],
        "dest": "MXP",
-       "depart": "2026-12-17 08:00",
-       "arrive": "2026-12-18 11:45",
+       "depart": "2026-12-17 07:00",
+       "arrive": "2026-12-18 14:55",
        "layovers": [
         {
-         "id": "PHL",
-         "min": 146
+         "id": "SEA",
+         "min": 467
         },
         {
-         "id": "LHR",
-         "min": 125
+         "id": "CDG",
+         "min": 155
         }
        ],
        "flightNumbers": [
-        "AA 424",
-        "BA 66",
-        "BA 580"
-       ],
-       "top": true
-      },
-      {
-       "price": 2148,
-       "airlines": [
-        {
-         "code": "UA",
-         "name": "United"
-        },
-        {
-         "code": "AZ",
-         "name": "ITA"
-        }
-       ],
-       "primary": "UA",
-       "mixed": true,
-       "stops": 2,
-       "durationMin": 1093,
-       "path": [
-        "PDX",
-        "ORD",
-        "FCO",
-        "LIN"
-       ],
-       "dest": "LIN",
-       "depart": "2026-12-17 07:02",
-       "arrive": "2026-12-18 10:15",
-       "layovers": [
-        {
-         "id": "ORD",
-         "min": 154
-        },
-        {
-         "id": "FCO",
-         "min": 75
-        }
-       ],
-       "flightNumbers": [
-        "UA 2306",
-        "UA 970",
-        "AZ 2028"
-       ],
-       "top": true
-      },
-      {
-       "price": 2171,
-       "airlines": [
-        {
-         "code": "AA",
-         "name": "American"
-        },
-        {
-         "code": "BA",
-         "name": "British Airways"
-        }
-       ],
-       "primary": "BA",
-       "mixed": true,
-       "stops": 2,
-       "durationMin": 1054,
-       "path": [
-        "PDX",
-        "ORD",
-        "LHR",
-        "LIN"
-       ],
-       "dest": "LIN",
-       "depart": "2026-12-17 13:46",
-       "arrive": "2026-12-18 16:20",
-       "layovers": [
-        {
-         "id": "ORD",
-         "min": 110
-        },
-        {
-         "id": "LHR",
-         "min": 100
-        }
-       ],
-       "flightNumbers": [
-        "AA 563",
-        "BA 296",
-        "BA 584"
+        "DL 3695",
+        "AF 77",
+        "AF 1330"
        ],
        "top": false
       },
       {
-       "price": 2200,
+       "price": 2400,
+       "airlines": [
+        {
+         "code": "AS",
+         "name": "Alaska"
+        },
+        {
+         "code": "DE",
+         "name": "Condor"
+        }
+       ],
+       "primary": "DE",
+       "mixed": true,
+       "stops": 2,
+       "durationMin": 1353,
+       "path": [
+        "PDX",
+        "SEA",
+        "FRA",
+        "MXP"
+       ],
+       "dest": "MXP",
+       "depart": "2026-12-17 13:52",
+       "arrive": "2026-12-18 21:25",
+       "layovers": [
+        {
+         "id": "SEA",
+         "min": 171
+        },
+        {
+         "id": "FRA",
+         "min": 430
+        }
+       ],
+       "flightNumbers": [
+        "AS 3154",
+        "DE 2033",
+        "DE 4260"
+       ],
+       "top": false
+      },
+      {
+       "price": 2420,
+       "airlines": [
+        {
+         "code": "AS",
+         "name": "Alaska"
+        },
+        {
+         "code": "DE",
+         "name": "Condor"
+        }
+       ],
+       "primary": "DE",
+       "mixed": true,
+       "stops": 2,
+       "durationMin": 1003,
+       "path": [
+        "PDX",
+        "SEA",
+        "FRA",
+        "MXP"
+       ],
+       "dest": "MXP",
+       "depart": "2026-12-17 13:52",
+       "arrive": "2026-12-18 15:35",
+       "layovers": [
+        {
+         "id": "SEA",
+         "min": 171
+        },
+        {
+         "id": "FRA",
+         "min": 80
+        }
+       ],
+       "flightNumbers": [
+        "AS 3154",
+        "DE 2033",
+        "DE 4264"
+       ],
+       "top": true
+      },
+      {
+       "price": 2429,
+       "airlines": [
+        {
+         "code": "DL",
+         "name": "Delta"
+        },
+        {
+         "code": "KL",
+         "name": "KLM"
+        }
+       ],
+       "primary": "DL",
+       "mixed": true,
+       "stops": 2,
+       "durationMin": 1057,
+       "path": [
+        "PDX",
+        "SEA",
+        "AMS",
+        "LIN"
+       ],
+       "dest": "LIN",
+       "depart": "2026-12-17 09:23",
+       "arrive": "2026-12-18 12:00",
+       "layovers": [
+        {
+         "id": "SEA",
+         "min": 233
+        },
+        {
+         "id": "AMS",
+         "min": 55
+        }
+       ],
+       "flightNumbers": [
+        "DL 3953",
+        "DL 142",
+        "KL 1597"
+       ],
+       "top": true
+      },
+      {
+       "price": 2443,
+       "airlines": [
+        {
+         "code": "AC",
+         "name": "Air Canada"
+        },
+        {
+         "code": "LH",
+         "name": "Lufthansa"
+        }
+       ],
+       "primary": "LH",
+       "mixed": true,
+       "stops": 2,
+       "durationMin": 1060,
+       "path": [
+        "PDX",
+        "YVR",
+        "FRA",
+        "LIN"
+       ],
+       "dest": "LIN",
+       "depart": "2026-12-17 10:00",
+       "arrive": "2026-12-18 12:40",
+       "layovers": [
+        {
+         "id": "YVR",
+         "min": 126
+        },
+        {
+         "id": "FRA",
+         "min": 195
+        }
+       ],
+       "flightNumbers": [
+        "AC 8651",
+        "LH 493",
+        "LH 272"
+       ],
+       "top": false
+      },
+      {
+       "price": 2540,
+       "airlines": [
+        {
+         "code": "AS",
+         "name": "Alaska"
+        },
+        {
+         "code": "DE",
+         "name": "Condor"
+        }
+       ],
+       "primary": "DE",
+       "mixed": true,
+       "stops": 2,
+       "durationMin": 1293,
+       "path": [
+        "PDX",
+        "SEA",
+        "FRA",
+        "MXP"
+       ],
+       "dest": "MXP",
+       "depart": "2026-12-17 14:52",
+       "arrive": "2026-12-18 21:25",
+       "layovers": [
+        {
+         "id": "SEA",
+         "min": 116
+        },
+        {
+         "id": "FRA",
+         "min": 430
+        }
+       ],
+       "flightNumbers": [
+        "AS 2042",
+        "DE 2033",
+        "DE 4260"
+       ],
+       "top": false
+      },
+      {
+       "price": 2560,
        "airlines": [
         {
          "code": "AS",
@@ -22304,94 +22372,10 @@
         "DE 2033",
         "DE 4264"
        ],
-       "top": true
-      },
-      {
-       "price": 2251,
-       "airlines": [
-        {
-         "code": "AC",
-         "name": "Air Canada"
-        },
-        {
-         "code": "LH",
-         "name": "Lufthansa"
-        }
-       ],
-       "primary": "LH",
-       "mixed": true,
-       "stops": 2,
-       "durationMin": 1240,
-       "path": [
-        "PDX",
-        "YVR",
-        "FRA",
-        "LIN"
-       ],
-       "dest": "LIN",
-       "depart": "2026-12-17 07:00",
-       "arrive": "2026-12-18 12:40",
-       "layovers": [
-        {
-         "id": "YVR",
-         "min": 306
-        },
-        {
-         "id": "FRA",
-         "min": 195
-        }
-       ],
-       "flightNumbers": [
-        "AC 8649",
-        "LH 493",
-        "LH 272"
-       ],
        "top": false
       },
       {
-       "price": 2433,
-       "airlines": [
-        {
-         "code": "UA",
-         "name": "United"
-        },
-        {
-         "code": "LX",
-         "name": "SWISS"
-        }
-       ],
-       "primary": "UA",
-       "mixed": true,
-       "stops": 2,
-       "durationMin": 1058,
-       "path": [
-        "PDX",
-        "ORD",
-        "ZRH",
-        "MXP"
-       ],
-       "dest": "MXP",
-       "depart": "2026-12-17 07:02",
-       "arrive": "2026-12-18 09:40",
-       "layovers": [
-        {
-         "id": "ORD",
-         "min": 184
-        },
-        {
-         "id": "ZRH",
-         "min": 50
-        }
-       ],
-       "flightNumbers": [
-        "UA 2306",
-        "UA 3",
-        "LX 1612"
-       ],
-       "top": false
-      },
-      {
-       "price": 2451,
+       "price": 2581,
        "airlines": [
         {
          "code": "UA",
@@ -22405,115 +22389,35 @@
        "primary": "UA",
        "mixed": true,
        "stops": 2,
-       "durationMin": 1015,
-       "path": [
-        "PDX",
-        "ORD",
-        "FRA",
-        "LIN"
-       ],
-       "dest": "LIN",
-       "depart": "2026-12-17 10:45",
-       "arrive": "2026-12-18 12:40",
-       "layovers": [
-        {
-         "id": "ORD",
-         "min": 74
-        },
-        {
-         "id": "FRA",
-         "min": 110
-        }
-       ],
-       "flightNumbers": [
-        "UA 1923",
-        "UA 907",
-        "LH 272"
-       ],
-       "top": false
-      },
-      {
-       "price": 2562,
-       "airlines": [
-        {
-         "code": "UA",
-         "name": "United"
-        },
-        {
-         "code": "AZ",
-         "name": "ITA"
-        }
-       ],
-       "primary": "UA",
-       "mixed": true,
-       "stops": 2,
-       "durationMin": 1560,
-       "path": [
-        "PDX",
-        "ORD",
-        "BRU",
-        "LIN"
-       ],
-       "dest": "LIN",
-       "depart": "2026-12-17 10:45",
-       "arrive": "2026-12-18 21:45",
-       "layovers": [
-        {
-         "id": "ORD",
-         "min": 59
-        },
-        {
-         "id": "BRU",
-         "min": 680
-        }
-       ],
-       "flightNumbers": [
-        "UA 1923",
-        "UA 972",
-        "AZ 153"
-       ],
-       "top": false
-      },
-      {
-       "price": 2562,
-       "airlines": [
-        {
-         "code": "UA",
-         "name": "United"
-        }
-       ],
-       "primary": "UA",
-       "mixed": false,
-       "stops": 2,
-       "durationMin": 1050,
+       "durationMin": 1121,
        "path": [
         "PDX",
         "DEN",
-        "EWR",
+        "MUC",
         "MXP"
        ],
        "dest": "MXP",
-       "depart": "2026-12-17 05:00",
-       "arrive": "2026-12-18 07:30",
+       "depart": "2026-12-17 12:49",
+       "arrive": "2026-12-18 16:30",
        "layovers": [
         {
          "id": "DEN",
-         "min": 75
+         "min": 248
         },
         {
-         "id": "EWR",
-         "min": 120
+         "id": "MUC",
+         "min": 65
         }
        ],
        "flightNumbers": [
-        "UA 459",
-        "UA 2381",
-        "UA 19"
+        "UA 1894",
+        "UA 760",
+        "LH 1856"
        ],
        "top": false
       },
       {
-       "price": 2639,
+       "price": 2591,
        "airlines": [
         {
          "code": "AC",
@@ -22552,94 +22456,210 @@
         "LH 493",
         "LH 248"
        ],
+       "top": true
+      },
+      {
+       "price": 2599,
+       "airlines": [
+        {
+         "code": "DL",
+         "name": "Delta"
+        },
+        {
+         "code": "KL",
+         "name": "KLM"
+        }
+       ],
+       "primary": "DL",
+       "mixed": true,
+       "stops": 2,
+       "durationMin": 1023,
+       "path": [
+        "PDX",
+        "SLC",
+        "AMS",
+        "LIN"
+       ],
+       "dest": "LIN",
+       "depart": "2026-12-17 09:57",
+       "arrive": "2026-12-18 12:00",
+       "layovers": [
+        {
+         "id": "SLC",
+         "min": 140
+        },
+        {
+         "id": "AMS",
+         "min": 80
+        }
+       ],
+       "flightNumbers": [
+        "DL 1203",
+        "DL 56",
+        "KL 1597"
+       ],
        "top": false
       },
       {
-       "price": 2643,
+       "price": 2696,
+       "airlines": [
+        {
+         "code": "DL",
+         "name": "Delta"
+        },
+        {
+         "code": "KL",
+         "name": "KLM"
+        }
+       ],
+       "primary": "DL",
+       "mixed": true,
+       "stops": 2,
+       "durationMin": 1200,
+       "path": [
+        "PDX",
+        "SEA",
+        "AMS",
+        "LIN"
+       ],
+       "dest": "LIN",
+       "depart": "2026-12-17 07:00",
+       "arrive": "2026-12-18 12:00",
+       "layovers": [
+        {
+         "id": "SEA",
+         "min": 377
+        },
+        {
+         "id": "AMS",
+         "min": 55
+        }
+       ],
+       "flightNumbers": [
+        "DL 3695",
+        "DL 142",
+        "KL 1597"
+       ],
+       "top": false
+      },
+      {
+       "price": 2697,
        "airlines": [
         {
          "code": "UA",
          "name": "United"
-        },
-        {
-         "code": "LH",
-         "name": "Lufthansa"
         }
        ],
        "primary": "UA",
-       "mixed": true,
-       "stops": 2,
-       "durationMin": 1118,
+       "mixed": false,
+       "stops": 1,
+       "durationMin": 1386,
        "path": [
         "PDX",
-        "ORD",
-        "FRA",
+        "EWR",
         "MXP"
        ],
        "dest": "MXP",
-       "depart": "2026-12-17 07:02",
-       "arrive": "2026-12-18 10:40",
+       "depart": "2026-12-17 23:24",
+       "arrive": "2026-12-19 07:30",
        "layovers": [
         {
-         "id": "ORD",
-         "min": 129
-        },
-        {
-         "id": "FRA",
-         "min": 170
+         "id": "EWR",
+         "min": 603
         }
        ],
        "flightNumbers": [
-        "UA 2306",
-        "UA 944",
-        "LH 248"
+        "UA 1802",
+        "UA 19"
        ],
-       "top": false
+       "top": true
       },
       {
-       "price": 2741,
+       "price": 2715,
        "airlines": [
         {
-         "code": "AC",
-         "name": "Air Canada"
+         "code": "DL",
+         "name": "Delta"
         },
         {
-         "code": "LH",
-         "name": "Lufthansa"
+         "code": "KL",
+         "name": "KLM"
         }
        ],
-       "primary": "LH",
+       "primary": "DL",
        "mixed": true,
        "stops": 2,
-       "durationMin": 1145,
+       "durationMin": 928,
        "path": [
         "PDX",
-        "YVR",
-        "FRA",
+        "SEA",
+        "AMS",
         "LIN"
        ],
        "dest": "LIN",
-       "depart": "2026-12-17 10:00",
-       "arrive": "2026-12-18 14:05",
+       "depart": "2026-12-17 11:32",
+       "arrive": "2026-12-18 12:00",
        "layovers": [
         {
-         "id": "YVR",
-         "min": 126
+         "id": "SEA",
+         "min": 110
         },
         {
-         "id": "FRA",
-         "min": 280
+         "id": "AMS",
+         "min": 55
         }
        ],
        "flightNumbers": [
-        "AC 8651",
-        "LH 493",
-        "LH 274"
+        "DL 3818",
+        "DL 142",
+        "KL 1597"
        ],
        "top": false
       },
       {
-       "price": 3063,
+       "price": 2758,
+       "airlines": [
+        {
+         "code": "DL",
+         "name": "Delta"
+        },
+        {
+         "code": "AZ",
+         "name": "ITA"
+        }
+       ],
+       "primary": "DL",
+       "mixed": true,
+       "stops": 2,
+       "durationMin": 1036,
+       "path": [
+        "PDX",
+        "MSP",
+        "FCO",
+        "LIN"
+       ],
+       "dest": "LIN",
+       "depart": "2026-12-17 11:59",
+       "arrive": "2026-12-18 14:15",
+       "layovers": [
+        {
+         "id": "MSP",
+         "min": 48
+        },
+        {
+         "id": "FCO",
+         "min": 150
+        }
+       ],
+       "flightNumbers": [
+        "DL 1968",
+        "DL 302",
+        "AZ 2042"
+       ],
+       "top": false
+      },
+      {
+       "price": 3050,
        "airlines": [
         {
          "code": "UA",
@@ -22685,91 +22705,49 @@
        "top": false
       },
       {
-       "price": 3821,
+       "price": 3050,
        "airlines": [
         {
-         "code": "UA",
-         "name": "United"
+         "code": "AC",
+         "name": "Air Canada"
         },
         {
-         "code": "SN",
-         "name": "Brussels Airlines"
+         "code": "LH",
+         "name": "Lufthansa"
         }
        ],
-       "primary": "UA",
+       "primary": "LH",
        "mixed": true,
        "stops": 2,
-       "durationMin": 995,
+       "durationMin": 1240,
        "path": [
         "PDX",
-        "ORD",
-        "BRU",
+        "YVR",
+        "FRA",
         "LIN"
        ],
        "dest": "LIN",
-       "depart": "2026-12-17 10:45",
-       "arrive": "2026-12-18 12:20",
+       "depart": "2026-12-17 07:00",
+       "arrive": "2026-12-18 12:40",
        "layovers": [
         {
-         "id": "ORD",
-         "min": 59
+         "id": "YVR",
+         "min": 306
         },
         {
-         "id": "BRU",
-         "min": 120
+         "id": "FRA",
+         "min": 195
         }
        ],
        "flightNumbers": [
-        "UA 1923",
-        "UA 972",
-        "SN 3147"
+        "AC 8649",
+        "LH 493",
+        "LH 272"
        ],
        "top": false
       },
       {
-       "price": 3905,
-       "airlines": [
-        {
-         "code": "DL",
-         "name": "Delta"
-        },
-        {
-         "code": "KL",
-         "name": "KLM"
-        }
-       ],
-       "primary": "DL",
-       "mixed": true,
-       "stops": 2,
-       "durationMin": 928,
-       "path": [
-        "PDX",
-        "SEA",
-        "AMS",
-        "LIN"
-       ],
-       "dest": "LIN",
-       "depart": "2026-12-17 11:32",
-       "arrive": "2026-12-18 12:00",
-       "layovers": [
-        {
-         "id": "SEA",
-         "min": 110
-        },
-        {
-         "id": "AMS",
-         "min": 55
-        }
-       ],
-       "flightNumbers": [
-        "DL 3818",
-        "DL 142",
-        "KL 1597"
-       ],
-       "top": false
-      },
-      {
-       "price": 4041,
+       "price": 4457,
        "airlines": [
         {
          "code": "AS",
@@ -22783,16 +22761,16 @@
        "primary": "BA",
        "mixed": true,
        "stops": 2,
-       "durationMin": 975,
+       "durationMin": 960,
        "path": [
         "PDX",
         "SEA",
         "LHR",
-        "MXP"
+        "LIN"
        ],
-       "dest": "MXP",
+       "dest": "LIN",
        "depart": "2026-12-17 10:30",
-       "arrive": "2026-12-18 11:45",
+       "arrive": "2026-12-18 11:30",
        "layovers": [
         {
          "id": "SEA",
@@ -22800,77 +22778,25 @@
         },
         {
          "id": "LHR",
-         "min": 90
+         "min": 75
         }
        ],
        "flightNumbers": [
         "AS 3217",
         "BA 52",
-        "BA 580"
+        "BA 568"
        ],
        "top": false
       }
      ],
      "google": {
-      "lowest": 2046,
+      "lowest": 2032,
       "level": "high",
       "typical": [
-       750,
+       770,
        1750
       ],
       "history": [
-       [
-        1790578800,
-        1554
-       ],
-       [
-        1790665200,
-        1552
-       ],
-       [
-        1790751600,
-        1498
-       ],
-       [
-        1790838000,
-        1493
-       ],
-       [
-        1790924400,
-        1493
-       ],
-       [
-        1791010800,
-        1494
-       ],
-       [
-        1791097200,
-        1488
-       ],
-       [
-        1791183600,
-        1489
-       ],
-       [
-        1791270000,
-        1498
-       ],
-       [
-        1791356400,
-        1591
-       ],
-       [
-        1791442800,
-        1587
-       ],
-       [
-        1791529200,
-        1589
-       ],
-       [
-        1791615600,
-        1587
-       ],
        [
         1791702000,
         1586
@@ -23057,18 +22983,70 @@
        ],
        [
         1795680000,
-        1852
+        1851
        ],
        [
         1795766400,
-        2046
+        1758
+       ],
+       [
+        1795852800,
+        1790
+       ],
+       [
+        1795939200,
+        1701
+       ],
+       [
+        1796025600,
+        1751
+       ],
+       [
+        1796112000,
+        1747
+       ],
+       [
+        1796198400,
+        1840
+       ],
+       [
+        1796284800,
+        1868
+       ],
+       [
+        1796371200,
+        1996
+       ],
+       [
+        1796457600,
+        2029
+       ],
+       [
+        1796544000,
+        2029
+       ],
+       [
+        1796630400,
+        2099
+       ],
+       [
+        1796716800,
+        1912
+       ],
+       [
+        1796803200,
+        1911
+       ],
+       [
+        1796889600,
+        2032
        ]
       ]
      },
      "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoyEgoyMDI2LTEyLTE3KAJqBwgBEgNQRFhyBwgBEgNNWFByBwgBEgNMSU5yBwgBEgNCR1kaMhIKMjAyNy0wMS0wNCgCagcIARIDTVhQagcIARIDTElOagcIARIDQkdZcgcIARIDUERYQAFIAXABmAEB&tfu=EgIIAQ"
     }
    },
-   "fetchedAt": "2026-12-10T05:05:46.441Z"
+   "fetchedAt": "2026-12-11T07:11:09.080Z"
   },
   "pdx-bay-area": {
    "pairs": {
@@ -23769,10 +23747,10 @@
     "2027-01-14_2027-01-17": {
      "outbound": "2027-01-14",
      "return": "2027-01-17",
-     "fetchedAt": "2026-12-08T03:38:57.098Z",
+     "fetchedAt": "2026-12-11T07:11:30.600Z",
      "options": [
       {
-       "price": 188,
+       "price": 171,
        "airlines": [
         {
          "code": "F9",
@@ -23804,34 +23782,77 @@
        "top": false
       },
       {
-       "price": 188,
+       "price": 187,
        "airlines": [
         {
-         "code": "F9",
-         "name": "Frontier"
+         "code": "AS",
+         "name": "Alaska"
         }
        ],
-       "primary": "F9",
+       "primary": "AS",
        "mixed": false,
-       "stops": 1,
-       "durationMin": 539,
+       "stops": 0,
+       "durationMin": 109,
        "path": [
         "PDX",
-        "LAS",
         "OAK"
        ],
        "dest": "OAK",
-       "depart": "2027-01-14 22:40",
-       "arrive": "2027-01-15 07:39",
-       "layovers": [
+       "depart": "2027-01-14 07:21",
+       "arrive": "2027-01-14 09:10",
+       "layovers": [],
+       "flightNumbers": [
+        "AS 2425"
+       ],
+       "top": true
+      },
+      {
+       "price": 189,
+       "airlines": [
         {
-         "id": "LAS",
-         "min": 301
+         "code": "WN",
+         "name": "Southwest"
         }
        ],
+       "primary": "WN",
+       "mixed": false,
+       "stops": 0,
+       "durationMin": 105,
+       "path": [
+        "PDX",
+        "OAK"
+       ],
+       "dest": "OAK",
+       "depart": "2027-01-14 06:45",
+       "arrive": "2027-01-14 08:30",
+       "layovers": [],
        "flightNumbers": [
-        "F9 1104",
-        "F9 2045"
+        "WN 2153"
+       ],
+       "top": false
+      },
+      {
+       "price": 189,
+       "airlines": [
+        {
+         "code": "WN",
+         "name": "Southwest"
+        }
+       ],
+       "primary": "WN",
+       "mixed": false,
+       "stops": 0,
+       "durationMin": 105,
+       "path": [
+        "PDX",
+        "OAK"
+       ],
+       "dest": "OAK",
+       "depart": "2027-01-14 17:20",
+       "arrive": "2027-01-14 19:05",
+       "layovers": [],
+       "flightNumbers": [
+        "WN 438"
        ],
        "top": false
       },
@@ -23889,56 +23910,6 @@
        "price": 202,
        "airlines": [
         {
-         "code": "WN",
-         "name": "Southwest"
-        }
-       ],
-       "primary": "WN",
-       "mixed": false,
-       "stops": 0,
-       "durationMin": 105,
-       "path": [
-        "PDX",
-        "OAK"
-       ],
-       "dest": "OAK",
-       "depart": "2027-01-14 17:20",
-       "arrive": "2027-01-14 19:05",
-       "layovers": [],
-       "flightNumbers": [
-        "WN 438"
-       ],
-       "top": true
-      },
-      {
-       "price": 202,
-       "airlines": [
-        {
-         "code": "AS",
-         "name": "Alaska"
-        }
-       ],
-       "primary": "AS",
-       "mixed": false,
-       "stops": 0,
-       "durationMin": 108,
-       "path": [
-        "PDX",
-        "OAK"
-       ],
-       "dest": "OAK",
-       "depart": "2027-01-14 17:38",
-       "arrive": "2027-01-14 19:26",
-       "layovers": [],
-       "flightNumbers": [
-        "AS 2104"
-       ],
-       "top": true
-      },
-      {
-       "price": 202,
-       "airlines": [
-        {
          "code": "UA",
          "name": "United"
         }
@@ -23957,31 +23928,6 @@
        "layovers": [],
        "flightNumbers": [
         "UA 1219"
-       ],
-       "top": false
-      },
-      {
-       "price": 202,
-       "airlines": [
-        {
-         "code": "WN",
-         "name": "Southwest"
-        }
-       ],
-       "primary": "WN",
-       "mixed": false,
-       "stops": 0,
-       "durationMin": 105,
-       "path": [
-        "PDX",
-        "OAK"
-       ],
-       "dest": "OAK",
-       "depart": "2027-01-14 06:45",
-       "arrive": "2027-01-14 08:30",
-       "layovers": [],
-       "flightNumbers": [
-        "WN 2153"
        ],
        "top": false
       },
@@ -24014,81 +23960,6 @@
        "price": 202,
        "airlines": [
         {
-         "code": "AS",
-         "name": "Alaska"
-        }
-       ],
-       "primary": "AS",
-       "mixed": false,
-       "stops": 0,
-       "durationMin": 117,
-       "path": [
-        "PDX",
-        "SFO"
-       ],
-       "dest": "SFO",
-       "depart": "2027-01-14 07:09",
-       "arrive": "2027-01-14 09:06",
-       "layovers": [],
-       "flightNumbers": [
-        "AS 526"
-       ],
-       "top": false
-      },
-      {
-       "price": 202,
-       "airlines": [
-        {
-         "code": "AS",
-         "name": "Alaska"
-        }
-       ],
-       "primary": "AS",
-       "mixed": false,
-       "stops": 0,
-       "durationMin": 109,
-       "path": [
-        "PDX",
-        "OAK"
-       ],
-       "dest": "OAK",
-       "depart": "2027-01-14 07:21",
-       "arrive": "2027-01-14 09:10",
-       "layovers": [],
-       "flightNumbers": [
-        "AS 2425"
-       ],
-       "top": false
-      },
-      {
-       "price": 202,
-       "airlines": [
-        {
-         "code": "AS",
-         "name": "Alaska"
-        }
-       ],
-       "primary": "AS",
-       "mixed": false,
-       "stops": 0,
-       "durationMin": 115,
-       "path": [
-        "PDX",
-        "SFO"
-       ],
-       "dest": "SFO",
-       "depart": "2027-01-14 14:46",
-       "arrive": "2027-01-14 16:41",
-       "layovers": [],
-       "flightNumbers": [
-        "AS 212"
-       ],
-       "top": false
-      },
-      {
-       "price": 202,
-       "airlines": [
-        {
          "code": "UA",
          "name": "United"
         }
@@ -24114,6 +23985,81 @@
        "price": 202,
        "airlines": [
         {
+         "code": "UA",
+         "name": "United"
+        }
+       ],
+       "primary": "UA",
+       "mixed": false,
+       "stops": 0,
+       "durationMin": 119,
+       "path": [
+        "PDX",
+        "SFO"
+       ],
+       "dest": "SFO",
+       "depart": "2027-01-14 19:19",
+       "arrive": "2027-01-14 21:18",
+       "layovers": [],
+       "flightNumbers": [
+        "UA 2615"
+       ],
+       "top": false
+      },
+      {
+       "price": 217,
+       "airlines": [
+        {
+         "code": "AS",
+         "name": "Alaska"
+        }
+       ],
+       "primary": "AS",
+       "mixed": false,
+       "stops": 0,
+       "durationMin": 117,
+       "path": [
+        "PDX",
+        "SFO"
+       ],
+       "dest": "SFO",
+       "depart": "2027-01-14 07:09",
+       "arrive": "2027-01-14 09:06",
+       "layovers": [],
+       "flightNumbers": [
+        "AS 526"
+       ],
+       "top": false
+      },
+      {
+       "price": 217,
+       "airlines": [
+        {
+         "code": "AS",
+         "name": "Alaska"
+        }
+       ],
+       "primary": "AS",
+       "mixed": false,
+       "stops": 0,
+       "durationMin": 115,
+       "path": [
+        "PDX",
+        "SFO"
+       ],
+       "dest": "SFO",
+       "depart": "2027-01-14 14:46",
+       "arrive": "2027-01-14 16:41",
+       "layovers": [],
+       "flightNumbers": [
+        "AS 212"
+       ],
+       "top": false
+      },
+      {
+       "price": 217,
+       "airlines": [
+        {
          "code": "AS",
          "name": "Alaska"
         }
@@ -24136,7 +24082,7 @@
        "top": false
       },
       {
-       "price": 202,
+       "price": 217,
        "airlines": [
         {
          "code": "AS",
@@ -24161,27 +24107,27 @@
        "top": false
       },
       {
-       "price": 202,
+       "price": 227,
        "airlines": [
         {
-         "code": "UA",
-         "name": "United"
+         "code": "AS",
+         "name": "Alaska"
         }
        ],
-       "primary": "UA",
+       "primary": "AS",
        "mixed": false,
        "stops": 0,
-       "durationMin": 119,
+       "durationMin": 108,
        "path": [
         "PDX",
-        "SFO"
+        "OAK"
        ],
-       "dest": "SFO",
-       "depart": "2027-01-14 19:19",
-       "arrive": "2027-01-14 21:18",
+       "dest": "OAK",
+       "depart": "2027-01-14 17:38",
+       "arrive": "2027-01-14 19:26",
        "layovers": [],
        "flightNumbers": [
-        "UA 2615"
+        "AS 2104"
        ],
        "top": false
       },
@@ -24212,25 +24158,13 @@
       }
      ],
      "google": {
-      "lowest": 188,
+      "lowest": 171,
       "level": "typical",
       "typical": [
-       155,
+       160,
        350
       ],
       "history": [
-       [
-        1791442800,
-        162
-       ],
-       [
-        1791529200,
-        162
-       ],
-       [
-        1791615600,
-        162
-       ],
        [
         1791702000,
         162
@@ -24462,6 +24396,18 @@
        [
         1796630400,
         188
+       ],
+       [
+        1796716800,
+        173
+       ],
+       [
+        1796803200,
+        171
+       ],
+       [
+        1796889600,
+        171
        ]
       ]
      },
@@ -25194,7 +25140,7 @@
      "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhopEgoyMDI3LTAyLTExKAFqBwgBEgNQRFhyBwgBEgNTRk9yBwgBEgNPQUsaKRIKMjAyNy0wMi0xNCgBagcIARIDU0ZPagcIARIDT0FLcgcIARIDUERYQAFIAXABmAEB&tfu=EgIIAQ"
     }
    },
-   "fetchedAt": "2026-12-10T05:05:57.707Z"
+   "fetchedAt": "2026-12-11T07:11:30.600Z"
   }
  }
 }
