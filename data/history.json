@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T20:01:31.435Z",
+ "updatedAt": "2026-12-26T18:56:34.382Z",
  "observations": [
   {
    "ts": "2026-11-16T05:51:33.398Z",
@@ -6328,6 +6328,36 @@
     "mixed": false,
     "dest": "SFO"
    }
+  },
+  {
+   "ts": "2026-12-26T18:56:20.733Z",
+   "routeId": "pdx-bay-area",
+   "outbound": "2027-02-11",
+   "return": "2027-02-14",
+   "lowest": 183,
+   "lows": {
+    "0": {
+     "any": 212,
+     "single": 212
+    },
+    "1": {
+     "any": 183,
+     "single": 183
+    }
+   },
+   "googleLevel": "typical",
+   "googleTypical": [
+    165,
+    320
+   ],
+   "cheapest": {
+    "airlines": [
+     "Frontier"
+    ],
+    "stops": 1,
+    "mixed": false,
+    "dest": "SFO"
+   }
   }
  ],
  "latest": {
@@ -7041,10 +7071,10 @@
     "2027-02-11_2027-02-14": {
      "outbound": "2027-02-11",
      "return": "2027-02-14",
-     "fetchedAt": "2026-12-23T19:59:50.270Z",
+     "fetchedAt": "2026-12-26T18:56:20.733Z",
      "options": [
       {
-       "price": 203,
+       "price": 183,
        "airlines": [
         {
          "code": "F9",
@@ -7076,7 +7106,39 @@
        "top": false
       },
       {
-       "price": 203,
+       "price": 183,
+       "airlines": [
+        {
+         "code": "F9",
+         "name": "Frontier"
+        }
+       ],
+       "primary": "F9",
+       "mixed": false,
+       "stops": 1,
+       "durationMin": 502,
+       "path": [
+        "PDX",
+        "LAS",
+        "OAK"
+       ],
+       "dest": "OAK",
+       "depart": "2027-02-11 09:28",
+       "arrive": "2027-02-11 17:50",
+       "layovers": [
+        {
+         "id": "LAS",
+         "min": 263
+        }
+       ],
+       "flightNumbers": [
+        "F9 1104",
+        "F9 3837"
+       ],
+       "top": false
+      },
+      {
+       "price": 183,
        "airlines": [
         {
          "code": "F9",
@@ -7174,11 +7236,11 @@
         "SFO"
        ],
        "dest": "SFO",
-       "depart": "2027-02-11 13:31",
-       "arrive": "2027-02-11 15:29",
+       "depart": "2027-02-11 15:38",
+       "arrive": "2027-02-11 17:36",
        "layovers": [],
        "flightNumbers": [
-        "UA 751"
+        "UA 1292"
        ],
        "top": true
       },
@@ -7274,16 +7336,16 @@
         "SFO"
        ],
        "dest": "SFO",
-       "depart": "2027-02-11 15:38",
-       "arrive": "2027-02-11 17:36",
+       "depart": "2027-02-11 13:31",
+       "arrive": "2027-02-11 15:29",
        "layovers": [],
        "flightNumbers": [
-        "UA 1292"
+        "UA 751"
        ],
        "top": false
       },
       {
-       "price": 234,
+       "price": 233,
        "airlines": [
         {
          "code": "UA",
@@ -7331,81 +7393,6 @@
         "AS 3010"
        ],
        "top": true
-      },
-      {
-       "price": 258,
-       "airlines": [
-        {
-         "code": "AS",
-         "name": "Alaska"
-        }
-       ],
-       "primary": "AS",
-       "mixed": false,
-       "stops": 0,
-       "durationMin": 118,
-       "path": [
-        "PDX",
-        "SFO"
-       ],
-       "dest": "SFO",
-       "depart": "2027-02-11 07:00",
-       "arrive": "2027-02-11 08:58",
-       "layovers": [],
-       "flightNumbers": [
-        "AS 526"
-       ],
-       "top": false
-      },
-      {
-       "price": 258,
-       "airlines": [
-        {
-         "code": "AS",
-         "name": "Alaska"
-        }
-       ],
-       "primary": "AS",
-       "mixed": false,
-       "stops": 0,
-       "durationMin": 116,
-       "path": [
-        "PDX",
-        "SFO"
-       ],
-       "dest": "SFO",
-       "depart": "2027-02-11 14:46",
-       "arrive": "2027-02-11 16:42",
-       "layovers": [],
-       "flightNumbers": [
-        "AS 650"
-       ],
-       "top": false
-      },
-      {
-       "price": 258,
-       "airlines": [
-        {
-         "code": "AS",
-         "name": "Alaska"
-        }
-       ],
-       "primary": "AS",
-       "mixed": false,
-       "stops": 0,
-       "durationMin": 114,
-       "path": [
-        "PDX",
-        "SFO"
-       ],
-       "dest": "SFO",
-       "depart": "2027-02-11 18:05",
-       "arrive": "2027-02-11 19:59",
-       "layovers": [],
-       "flightNumbers": [
-        "AS 1485"
-       ],
-       "top": false
       },
       {
        "price": 277,
@@ -7458,7 +7445,82 @@
        "top": false
       },
       {
-       "price": 288,
+       "price": 277,
+       "airlines": [
+        {
+         "code": "AS",
+         "name": "Alaska"
+        }
+       ],
+       "primary": "AS",
+       "mixed": false,
+       "stops": 0,
+       "durationMin": 118,
+       "path": [
+        "PDX",
+        "SFO"
+       ],
+       "dest": "SFO",
+       "depart": "2027-02-11 07:00",
+       "arrive": "2027-02-11 08:58",
+       "layovers": [],
+       "flightNumbers": [
+        "AS 526"
+       ],
+       "top": false
+      },
+      {
+       "price": 277,
+       "airlines": [
+        {
+         "code": "AS",
+         "name": "Alaska"
+        }
+       ],
+       "primary": "AS",
+       "mixed": false,
+       "stops": 0,
+       "durationMin": 116,
+       "path": [
+        "PDX",
+        "SFO"
+       ],
+       "dest": "SFO",
+       "depart": "2027-02-11 14:46",
+       "arrive": "2027-02-11 16:42",
+       "layovers": [],
+       "flightNumbers": [
+        "AS 650"
+       ],
+       "top": false
+      },
+      {
+       "price": 277,
+       "airlines": [
+        {
+         "code": "AS",
+         "name": "Alaska"
+        }
+       ],
+       "primary": "AS",
+       "mixed": false,
+       "stops": 0,
+       "durationMin": 114,
+       "path": [
+        "PDX",
+        "SFO"
+       ],
+       "dest": "SFO",
+       "depart": "2027-02-11 18:05",
+       "arrive": "2027-02-11 19:59",
+       "layovers": [],
+       "flightNumbers": [
+        "AS 1485"
+       ],
+       "top": false
+      },
+      {
+       "price": 307,
        "airlines": [
         {
          "code": "AS",
@@ -7483,7 +7545,7 @@
        "top": false
       },
       {
-       "price": 288,
+       "price": 307,
        "airlines": [
         {
          "code": "AS",
@@ -7509,25 +7571,13 @@
       }
      ],
      "google": {
-      "lowest": 203,
+      "lowest": 183,
       "level": "typical",
       "typical": [
-       160,
+       165,
        320
       ],
       "history": [
-       [
-        1792825200,
-        166
-       ],
-       [
-        1792911600,
-        182
-       ],
-       [
-        1792998000,
-        182
-       ],
        [
         1793084400,
         182
@@ -7759,13 +7809,25 @@
        [
         1798012800,
         203
+       ],
+       [
+        1798099200,
+        183
+       ],
+       [
+        1798185600,
+        183
+       ],
+       [
+        1798272000,
+        183
        ]
       ]
      },
      "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhopEgoyMDI3LTAyLTExKAFqBwgBEgNQRFhyBwgBEgNTRk9yBwgBEgNPQUsaKRIKMjAyNy0wMi0xNCgBagcIARIDU0ZPagcIARIDT0FLcgcIARIDUERYQAFIAXABmAEB&tfu=EgIIAQ"
     }
    },
-   "fetchedAt": "2026-12-24T20:01:28.611Z"
+   "fetchedAt": "2026-12-26T18:56:20.733Z"
   }
  }
 }
