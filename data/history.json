@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T21:19:03.194Z",
+ "updatedAt": "2026-12-30T20:48:59.384Z",
  "observations": [
   {
    "ts": "2026-11-16T05:51:33.398Z",
@@ -6418,6 +6418,36 @@
     "mixed": false,
     "dest": "SFO"
    }
+  },
+  {
+   "ts": "2026-12-30T20:48:54.407Z",
+   "routeId": "pdx-bay-area",
+   "outbound": "2027-01-14",
+   "return": "2027-01-17",
+   "lowest": 287,
+   "lows": {
+    "0": {
+     "any": 399,
+     "single": 399
+    },
+    "1": {
+     "any": 287,
+     "single": 287
+    }
+   },
+   "googleLevel": "typical",
+   "googleTypical": [
+    170,
+    370
+   ],
+   "cheapest": {
+    "airlines": [
+     "Frontier"
+    ],
+    "stops": 1,
+    "mixed": false,
+    "dest": "OAK"
+   }
   }
  ],
  "latest": {
@@ -6430,10 +6460,10 @@
     "2027-01-14_2027-01-17": {
      "outbound": "2027-01-14",
      "return": "2027-01-17",
-     "fetchedAt": "2026-12-27T18:56:21.505Z",
+     "fetchedAt": "2026-12-30T20:48:54.407Z",
      "options": [
       {
-       "price": 249,
+       "price": 287,
        "airlines": [
         {
          "code": "F9",
@@ -6465,7 +6495,7 @@
        "top": false
       },
       {
-       "price": 269,
+       "price": 301,
        "airlines": [
         {
          "code": "F9",
@@ -6497,57 +6527,7 @@
        "top": false
       },
       {
-       "price": 348,
-       "airlines": [
-        {
-         "code": "WN",
-         "name": "Southwest"
-        }
-       ],
-       "primary": "WN",
-       "mixed": false,
-       "stops": 0,
-       "durationMin": 105,
-       "path": [
-        "PDX",
-        "OAK"
-       ],
-       "dest": "OAK",
-       "depart": "2027-01-14 11:25",
-       "arrive": "2027-01-14 13:10",
-       "layovers": [],
-       "flightNumbers": [
-        "WN 445"
-       ],
-       "top": true
-      },
-      {
-       "price": 348,
-       "airlines": [
-        {
-         "code": "UA",
-         "name": "United"
-        }
-       ],
-       "primary": "UA",
-       "mixed": false,
-       "stops": 0,
-       "durationMin": 119,
-       "path": [
-        "PDX",
-        "SFO"
-       ],
-       "dest": "SFO",
-       "depart": "2027-01-14 13:18",
-       "arrive": "2027-01-14 15:17",
-       "layovers": [],
-       "flightNumbers": [
-        "UA 751"
-       ],
-       "top": true
-      },
-      {
-       "price": 348,
+       "price": 399,
        "airlines": [
         {
          "code": "UA",
@@ -6572,32 +6552,7 @@
        "top": false
       },
       {
-       "price": 348,
-       "airlines": [
-        {
-         "code": "WN",
-         "name": "Southwest"
-        }
-       ],
-       "primary": "WN",
-       "mixed": false,
-       "stops": 0,
-       "durationMin": 105,
-       "path": [
-        "PDX",
-        "OAK"
-       ],
-       "dest": "OAK",
-       "depart": "2027-01-14 06:45",
-       "arrive": "2027-01-14 08:30",
-       "layovers": [],
-       "flightNumbers": [
-        "WN 2153"
-       ],
-       "top": false
-      },
-      {
-       "price": 348,
+       "price": 399,
        "airlines": [
         {
          "code": "UA",
@@ -6622,7 +6577,32 @@
        "top": false
       },
       {
-       "price": 348,
+       "price": 399,
+       "airlines": [
+        {
+         "code": "UA",
+         "name": "United"
+        }
+       ],
+       "primary": "UA",
+       "mixed": false,
+       "stops": 0,
+       "durationMin": 119,
+       "path": [
+        "PDX",
+        "SFO"
+       ],
+       "dest": "SFO",
+       "depart": "2027-01-14 13:18",
+       "arrive": "2027-01-14 15:17",
+       "layovers": [],
+       "flightNumbers": [
+        "UA 751"
+       ],
+       "top": false
+      },
+      {
+       "price": 399,
        "airlines": [
         {
          "code": "UA",
@@ -6647,32 +6627,7 @@
        "top": false
       },
       {
-       "price": 348,
-       "airlines": [
-        {
-         "code": "WN",
-         "name": "Southwest"
-        }
-       ],
-       "primary": "WN",
-       "mixed": false,
-       "stops": 0,
-       "durationMin": 105,
-       "path": [
-        "PDX",
-        "OAK"
-       ],
-       "dest": "OAK",
-       "depart": "2027-01-14 17:20",
-       "arrive": "2027-01-14 19:05",
-       "layovers": [],
-       "flightNumbers": [
-        "WN 438"
-       ],
-       "top": false
-      },
-      {
-       "price": 348,
+       "price": 399,
        "airlines": [
         {
          "code": "UA",
@@ -6697,7 +6652,82 @@
        "top": false
       },
       {
-       "price": 358,
+       "price": 400,
+       "airlines": [
+        {
+         "code": "WN",
+         "name": "Southwest"
+        }
+       ],
+       "primary": "WN",
+       "mixed": false,
+       "stops": 0,
+       "durationMin": 105,
+       "path": [
+        "PDX",
+        "OAK"
+       ],
+       "dest": "OAK",
+       "depart": "2027-01-14 06:45",
+       "arrive": "2027-01-14 08:30",
+       "layovers": [],
+       "flightNumbers": [
+        "WN 2153"
+       ],
+       "top": true
+      },
+      {
+       "price": 400,
+       "airlines": [
+        {
+         "code": "WN",
+         "name": "Southwest"
+        }
+       ],
+       "primary": "WN",
+       "mixed": false,
+       "stops": 0,
+       "durationMin": 105,
+       "path": [
+        "PDX",
+        "OAK"
+       ],
+       "dest": "OAK",
+       "depart": "2027-01-14 17:20",
+       "arrive": "2027-01-14 19:05",
+       "layovers": [],
+       "flightNumbers": [
+        "WN 438"
+       ],
+       "top": true
+      },
+      {
+       "price": 427,
+       "airlines": [
+        {
+         "code": "WN",
+         "name": "Southwest"
+        }
+       ],
+       "primary": "WN",
+       "mixed": false,
+       "stops": 0,
+       "durationMin": 105,
+       "path": [
+        "PDX",
+        "OAK"
+       ],
+       "dest": "OAK",
+       "depart": "2027-01-14 11:25",
+       "arrive": "2027-01-14 13:10",
+       "layovers": [],
+       "flightNumbers": [
+        "WN 445"
+       ],
+       "top": true
+      },
+      {
+       "price": 459,
        "airlines": [
         {
          "code": "AS",
@@ -6719,60 +6749,10 @@
        "flightNumbers": [
         "AS 2425"
        ],
-       "top": false
-      },
-      {
-       "price": 367,
-       "airlines": [
-        {
-         "code": "AS",
-         "name": "Alaska"
-        }
-       ],
-       "primary": "AS",
-       "mixed": false,
-       "stops": 0,
-       "durationMin": 108,
-       "path": [
-        "PDX",
-        "OAK"
-       ],
-       "dest": "OAK",
-       "depart": "2027-01-14 17:38",
-       "arrive": "2027-01-14 19:26",
-       "layovers": [],
-       "flightNumbers": [
-        "AS 2104"
-       ],
-       "top": false
-      },
-      {
-       "price": 373,
-       "airlines": [
-        {
-         "code": "AS",
-         "name": "Alaska"
-        }
-       ],
-       "primary": "AS",
-       "mixed": false,
-       "stops": 0,
-       "durationMin": 113,
-       "path": [
-        "PDX",
-        "SFO"
-       ],
-       "dest": "SFO",
-       "depart": "2027-01-14 11:29",
-       "arrive": "2027-01-14 13:22",
-       "layovers": [],
-       "flightNumbers": [
-        "AS 255"
-       ],
        "top": true
       },
       {
-       "price": 373,
+       "price": 459,
        "airlines": [
         {
          "code": "AS",
@@ -6797,7 +6777,32 @@
        "top": false
       },
       {
-       "price": 373,
+       "price": 459,
+       "airlines": [
+        {
+         "code": "AS",
+         "name": "Alaska"
+        }
+       ],
+       "primary": "AS",
+       "mixed": false,
+       "stops": 0,
+       "durationMin": 113,
+       "path": [
+        "PDX",
+        "SFO"
+       ],
+       "dest": "SFO",
+       "depart": "2027-01-14 11:29",
+       "arrive": "2027-01-14 13:22",
+       "layovers": [],
+       "flightNumbers": [
+        "AS 255"
+       ],
+       "top": false
+      },
+      {
+       "price": 459,
        "airlines": [
         {
          "code": "AS",
@@ -6822,7 +6827,7 @@
        "top": false
       },
       {
-       "price": 373,
+       "price": 459,
        "airlines": [
         {
          "code": "AS",
@@ -6847,7 +6852,7 @@
        "top": false
       },
       {
-       "price": 373,
+       "price": 459,
        "airlines": [
         {
          "code": "AS",
@@ -6870,28 +6875,41 @@
         "AS 398"
        ],
        "top": false
+      },
+      {
+       "price": 468,
+       "airlines": [
+        {
+         "code": "AS",
+         "name": "Alaska"
+        }
+       ],
+       "primary": "AS",
+       "mixed": false,
+       "stops": 0,
+       "durationMin": 108,
+       "path": [
+        "PDX",
+        "OAK"
+       ],
+       "dest": "OAK",
+       "depart": "2027-01-14 17:38",
+       "arrive": "2027-01-14 19:26",
+       "layovers": [],
+       "flightNumbers": [
+        "AS 2104"
+       ],
+       "top": false
       }
      ],
      "google": {
-      "lowest": 249,
+      "lowest": 287,
       "level": "typical",
       "typical": [
        170,
        370
       ],
       "history": [
-       [
-        1793170800,
-        172
-       ],
-       [
-        1793257200,
-        172
-       ],
-       [
-        1793343600,
-        172
-       ],
        [
         1793430000,
         172
@@ -7123,6 +7141,18 @@
        [
         1798358400,
         249
+       ],
+       [
+        1798444800,
+        249
+       ],
+       [
+        1798531200,
+        300
+       ],
+       [
+        1798617600,
+        287
        ]
       ]
      },
@@ -7887,7 +7917,7 @@
      "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhopEgoyMDI3LTAyLTExKAFqBwgBEgNQRFhyBwgBEgNTRk9yBwgBEgNPQUsaKRIKMjAyNy0wMi0xNCgBagcIARIDU0ZPagcIARIDT0FLcgcIARIDUERYQAFIAXABmAEB&tfu=EgIIAQ"
     }
    },
-   "fetchedAt": "2026-12-29T21:18:59.276Z"
+   "fetchedAt": "2026-12-30T20:48:54.407Z"
   }
  }
 }
