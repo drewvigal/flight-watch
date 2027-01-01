@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T20:48:59.384Z",
+ "updatedAt": "2027-01-01T21:23:06.047Z",
  "observations": [
   {
    "ts": "2026-11-16T05:51:33.398Z",
@@ -6448,6 +6448,36 @@
     "mixed": false,
     "dest": "OAK"
    }
+  },
+  {
+   "ts": "2027-01-01T21:22:58.322Z",
+   "routeId": "pdx-bay-area",
+   "outbound": "2027-02-11",
+   "return": "2027-02-14",
+   "lowest": 162,
+   "lows": {
+    "0": {
+     "any": 181,
+     "single": 181
+    },
+    "1": {
+     "any": 162,
+     "single": 162
+    }
+   },
+   "googleLevel": "low",
+   "googleTypical": [
+    165,
+    320
+   ],
+   "cheapest": {
+    "airlines": [
+     "Frontier"
+    ],
+    "stops": 1,
+    "mixed": false,
+    "dest": "SFO"
+   }
   }
  ],
  "latest": {
@@ -7161,10 +7191,10 @@
     "2027-02-11_2027-02-14": {
      "outbound": "2027-02-11",
      "return": "2027-02-14",
-     "fetchedAt": "2026-12-29T21:18:59.276Z",
+     "fetchedAt": "2027-01-01T21:22:58.322Z",
      "options": [
       {
-       "price": 183,
+       "price": 162,
        "airlines": [
         {
          "code": "F9",
@@ -7196,39 +7226,7 @@
        "top": false
       },
       {
-       "price": 183,
-       "airlines": [
-        {
-         "code": "F9",
-         "name": "Frontier"
-        }
-       ],
-       "primary": "F9",
-       "mixed": false,
-       "stops": 1,
-       "durationMin": 502,
-       "path": [
-        "PDX",
-        "LAS",
-        "OAK"
-       ],
-       "dest": "OAK",
-       "depart": "2027-02-11 09:28",
-       "arrive": "2027-02-11 17:50",
-       "layovers": [
-        {
-         "id": "LAS",
-         "min": 263
-        }
-       ],
-       "flightNumbers": [
-        "F9 1104",
-        "F9 3837"
-       ],
-       "top": false
-      },
-      {
-       "price": 183,
+       "price": 162,
        "airlines": [
         {
          "code": "F9",
@@ -7260,7 +7258,7 @@
        "top": false
       },
       {
-       "price": 212,
+       "price": 181,
        "airlines": [
         {
          "code": "WN",
@@ -7285,7 +7283,7 @@
        "top": true
       },
       {
-       "price": 212,
+       "price": 181,
        "airlines": [
         {
          "code": "WN",
@@ -7310,7 +7308,7 @@
        "top": true
       },
       {
-       "price": 212,
+       "price": 181,
        "airlines": [
         {
          "code": "UA",
@@ -7335,32 +7333,7 @@
        "top": false
       },
       {
-       "price": 212,
-       "airlines": [
-        {
-         "code": "UA",
-         "name": "United"
-        }
-       ],
-       "primary": "UA",
-       "mixed": false,
-       "stops": 0,
-       "durationMin": 118,
-       "path": [
-        "PDX",
-        "SFO"
-       ],
-       "dest": "SFO",
-       "depart": "2027-02-11 07:00",
-       "arrive": "2027-02-11 08:58",
-       "layovers": [],
-       "flightNumbers": [
-        "UA 2818"
-       ],
-       "top": false
-      },
-      {
-       "price": 212,
+       "price": 181,
        "airlines": [
         {
          "code": "UA",
@@ -7385,7 +7358,7 @@
        "top": false
       },
       {
-       "price": 212,
+       "price": 181,
        "airlines": [
         {
          "code": "UA",
@@ -7410,32 +7383,7 @@
        "top": false
       },
       {
-       "price": 212,
-       "airlines": [
-        {
-         "code": "UA",
-         "name": "United"
-        }
-       ],
-       "primary": "UA",
-       "mixed": false,
-       "stops": 0,
-       "durationMin": 118,
-       "path": [
-        "PDX",
-        "SFO"
-       ],
-       "dest": "SFO",
-       "depart": "2027-02-11 19:20",
-       "arrive": "2027-02-11 21:18",
-       "layovers": [],
-       "flightNumbers": [
-        "UA 2615"
-       ],
-       "top": false
-      },
-      {
-       "price": 212,
+       "price": 181,
        "airlines": [
         {
          "code": "WN",
@@ -7460,7 +7408,57 @@
        "top": false
       },
       {
-       "price": 257,
+       "price": 213,
+       "airlines": [
+        {
+         "code": "UA",
+         "name": "United"
+        }
+       ],
+       "primary": "UA",
+       "mixed": false,
+       "stops": 0,
+       "durationMin": 118,
+       "path": [
+        "PDX",
+        "SFO"
+       ],
+       "dest": "SFO",
+       "depart": "2027-02-11 07:00",
+       "arrive": "2027-02-11 08:58",
+       "layovers": [],
+       "flightNumbers": [
+        "UA 2818"
+       ],
+       "top": false
+      },
+      {
+       "price": 231,
+       "airlines": [
+        {
+         "code": "UA",
+         "name": "United"
+        }
+       ],
+       "primary": "UA",
+       "mixed": false,
+       "stops": 0,
+       "durationMin": 118,
+       "path": [
+        "PDX",
+        "SFO"
+       ],
+       "dest": "SFO",
+       "depart": "2027-02-11 19:20",
+       "arrive": "2027-02-11 21:18",
+       "layovers": [],
+       "flightNumbers": [
+        "UA 2615"
+       ],
+       "top": false
+      },
+      {
+       "price": 258,
        "airlines": [
         {
          "code": "AS",
@@ -7485,7 +7483,7 @@
        "top": true
       },
       {
-       "price": 257,
+       "price": 258,
        "airlines": [
         {
          "code": "AS",
@@ -7510,7 +7508,7 @@
        "top": false
       },
       {
-       "price": 257,
+       "price": 258,
        "airlines": [
         {
          "code": "AS",
@@ -7535,7 +7533,7 @@
        "top": false
       },
       {
-       "price": 307,
+       "price": 267,
        "airlines": [
         {
          "code": "AS",
@@ -7560,7 +7558,7 @@
        "top": false
       },
       {
-       "price": 307,
+       "price": 297,
        "airlines": [
         {
          "code": "AS",
@@ -7585,7 +7583,7 @@
        "top": false
       },
       {
-       "price": 307,
+       "price": 297,
        "airlines": [
         {
          "code": "AS",
@@ -7610,7 +7608,7 @@
        "top": false
       },
       {
-       "price": 307,
+       "price": 297,
        "airlines": [
         {
          "code": "AS",
@@ -7635,7 +7633,7 @@
        "top": false
       },
       {
-       "price": 307,
+       "price": 297,
        "airlines": [
         {
          "code": "AS",
@@ -7661,25 +7659,13 @@
       }
      ],
      "google": {
-      "lowest": 183,
-      "level": "typical",
+      "lowest": 162,
+      "level": "low",
       "typical": [
        165,
        320
       ],
       "history": [
-       [
-        1793343600,
-        182
-       ],
-       [
-        1793430000,
-        192
-       ],
-       [
-        1793516400,
-        192
-       ],
        [
         1793606400,
         177
@@ -7911,13 +7897,25 @@
        [
         1798531200,
         183
+       ],
+       [
+        1798617600,
+        183
+       ],
+       [
+        1798704000,
+        171
+       ],
+       [
+        1798790400,
+        162
        ]
       ]
      },
      "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhopEgoyMDI3LTAyLTExKAFqBwgBEgNQRFhyBwgBEgNTRk9yBwgBEgNPQUsaKRIKMjAyNy0wMi0xNCgBagcIARIDU0ZPagcIARIDT0FLcgcIARIDUERYQAFIAXABmAEB&tfu=EgIIAQ"
     }
    },
-   "fetchedAt": "2026-12-30T20:48:54.407Z"
+   "fetchedAt": "2027-01-01T21:22:58.322Z"
   }
  }
 }
